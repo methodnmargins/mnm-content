@@ -1,2 +1,2 @@
 # mnm-content
-Social media posts for Method &amp; Margin
+Images and videos for Method & Margins social posts. See PLAYBOOK.md.
