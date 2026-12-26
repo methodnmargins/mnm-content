@@ -315,14 +315,15 @@ No reel scheduled for Saturday yet.
 ## 26 Dec 2026 — repo moved
 Everything copied from github.com/HumairaSubhan/methodnmargin-posts to github.com/methodnmargins/mnm-content. Media URLs are now https://raw.githubusercontent.com/methodnmargins/mnm-content/main/<path>.
 
-## 2026-12-26 — Saturday (images made, NOT SCHEDULED YET; posts and captions ready in tools/schedule_2026-12-26.json)
+## 2026-12-26 — Saturday (SCHEDULED in Metricool; first day with media from mnm-content; payloads in tools/schedule_2026-12-26.json)
+Paycheck and Debt were moved later (from 09:00 and 10:00) because repo access was fixed at 10:20 Riyadh.
 | Riyadh | Network | Product | Hook | File | Metricool |
 |---|---|---|---|---|---|
-| 09:00 | Pinterest (ADHD) | Paycheck | "Paycheck short? See the next step." recovery plan | posts/2026-12-26-pin-paycheck-next-step.jpg | — |
-| 10:00 | Instagram | Debt | "Pick a date. See what it takes." Be debt free by… | posts/2026-12-26-ig-debt-pick-a-date.jpg | — |
-| 10:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-26-pin-debt-pick-a-date.jpg | — |
-| 12:00 | IG Reel + TT + YT · Pinterest | Goal reel | "2027 goals that last" | videos/reel-goal-2027-goals-that-last.mp4 | — |
-| 14:00 | Pinterest (ADHD) | Budget | "Your money data? It stays with you." offline + backup | posts/2026-12-26-pin-budget-stays-with-you.jpg | — |
-| 18:00 | Instagram | Pricing | "Free shipping isn’t free." shipping options | posts/2026-12-26-ig-pricing-free-shipping.jpg | — |
-| 18:00 | Pinterest (SB Finance) | Pricing | same | posts/2026-12-26-pin-pricing-free-shipping.jpg | — |
-| 20:00 | Pinterest (ADHD) | Goal | "Rough week? Start it over." fresh start | posts/2026-12-26-pin-goal-start-over.jpg | — |
+| 12:00 | IG Reel + TT + YT · Pinterest | Goal reel | "2027 goals that last" | videos/reel-goal-2027-goals-that-last.mp4 | #486441965 · #486441972 |
+| 14:00 | Pinterest (ADHD) | Budget | "Your money data? It stays with you." offline + backup | posts/2026-12-26-pin-budget-stays-with-you.jpg | #486441986 |
+| 15:00 | Instagram | Debt | "Pick a date. See what it takes." Be debt free by… | posts/2026-12-26-ig-debt-pick-a-date.jpg | #486442003 |
+| 15:00 | Pinterest (ADHD) | Debt | same | posts/2026-12-26-pin-debt-pick-a-date.jpg | #486442039 |
+| 16:00 | Pinterest (ADHD) | Paycheck | "Paycheck short? See the next step." recovery plan | posts/2026-12-26-pin-paycheck-next-step.jpg | #486442071 |
+| 18:00 | Instagram | Pricing | "Free shipping isn’t free." shipping options | posts/2026-12-26-ig-pricing-free-shipping.jpg | #486442101 |
+| 18:00 | Pinterest (SB Finance) | Pricing | same | posts/2026-12-26-pin-pricing-free-shipping.jpg | #486442138 |
+| 20:00 | Pinterest (ADHD) | Goal | "Rough week? Start it over." fresh start | posts/2026-12-26-pin-goal-start-over.jpg | #486442160 |
