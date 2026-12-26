@@ -327,3 +327,17 @@ Paycheck and Debt were moved later (from 09:00 and 10:00) because repo access wa
 | 18:00 | Instagram | Pricing | "Free shipping isn’t free." shipping options | posts/2026-12-26-ig-pricing-free-shipping.jpg | #486442101 |
 | 18:00 | Pinterest (SB Finance) | Pricing | same | posts/2026-12-26-pin-pricing-free-shipping.jpg | #486442138 |
 | 20:00 | Pinterest (ADHD) | Goal | "Rough week? Start it over." fresh start | posts/2026-12-26-pin-goal-start-over.jpg | #486442160 |
+
+## 2026-12-27 — Sunday (MADE, NOT SCHEDULED: waiting for owner approval; payloads in tools/schedule_2026-12-27.json; reel is text-only)
+| Riyadh | Network | Product | Hook | File | Metricool |
+|---|---|---|---|---|---|
+| 09:00 | Pinterest | Budget | "Boring budget? Pick your colors." | posts/2026-12-27-pin-budget-pick-a-look.jpg | — |
+| 10:00 | Instagram | Paycheck | "Own minus owe. That’s your number." | posts/2026-12-27-ig-paycheck-net-worth.jpg | — |
+| 10:00 | Pinterest | Paycheck | "Own minus owe. That’s your number." | posts/2026-12-27-pin-paycheck-net-worth.jpg | — |
+| 12:00 | Instagram + TikTok + YouTube Short | Debt | "Start 2027 with a debt plan" | videos/reel-debt-2027-debt-plan.mp4 | — |
+| 12:00 | Pinterest | Debt | "Start 2027 with a debt plan" | videos/reel-debt-2027-debt-plan.mp4 | — |
+| 14:00 | Pinterest | Pricing | "Made a batch? Price just one." | posts/2026-12-27-pin-pricing-batch-cost.jpg | — |
+| 18:00 | Instagram | Goal | "Saving for 2027? See your finish." | posts/2026-12-27-ig-goal-on-pace.jpg | — |
+| 18:00 | Pinterest | Goal | "Saving for 2027? See your finish." | posts/2026-12-27-pin-goal-on-pace.jpg | — |
+| 20:00 | Pinterest | Debt | "Card half full? Know your percent." | posts/2026-12-27-pin-debt-card-percent.jpg | — |
+Reel: tools/reels/debtplan27.py + mix9.py (same Epidemic ids as snowball, re-downloaded). explainer2.py font path is now relative to this repo.

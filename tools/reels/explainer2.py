@@ -2,7 +2,7 @@
 python3 explainer.py [frames t1,t2,...]   -> out4/habits-video.mp4 or stills"""
 import sys, os, json, subprocess
 from playwright.sync_api import sync_playwright
-FD = '/home/claude/methodnmargin-posts/tools/fonts/'; GF = '/usr/share/fonts/truetype/google-fonts/'
+FD=__import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','fonts'))+'/'; GF = '/usr/share/fonts/truetype/google-fonts/'
 A = '/home/claude/methodnmargin-posts/assets/'
 FPS = 30; DUR = 45.6
 NAVY = '#12203A'; CREAM = '#F4F1EA'
