@@ -342,16 +342,16 @@ Paycheck and Debt were moved later (from 09:00 and 10:00) because repo access wa
 | 20:00 | Pinterest | Debt | "Card half full? Know your percent." | posts/2026-12-27-pin-debt-card-percent.jpg | #486474357 |
 Reel: tools/reels/debtplan27.py + mix9.py (same Epidemic ids as snowball, re-downloaded). explainer2.py font path is now relative to this repo.
 
-## 2026-12-28 — Monday (MADE, NOT SCHEDULED: waiting for owner approval; payloads in tools/schedule_2026-12-28.json; reel is text-only)
+## 2026-12-28 — Monday (SCHEDULED in Metricool, owner approved 26 Dec; payloads in tools/schedule_2026-12-28.json; reel is text-only)
 | Riyadh | Network | Product | Hook | File | Metricool |
 |---|---|---|---|---|---|
-| 09:00 | Pinterest | Goal | "Motivation gone? Read your why." | posts/2026-12-28-pin-goal-read-your-why.jpg | — |
-| 10:00 | Instagram | Paycheck | "End of December? Take five." (remake) | posts/2026-12-28-ig-paycheck-monthly-review.jpg | — |
-| 10:00 | Pinterest | Paycheck | "End of December? Take five." (remake) | posts/2026-12-28-pin-paycheck-monthly-review.jpg | — |
-| 12:00 | Instagram + TikTok + YouTube Short | Pricing | "Raising prices for 2027?" | videos/reel-pricing-raise-prices-2027.mp4 | — |
-| 12:00 | Pinterest | Pricing | "Raising prices for 2027?" | videos/reel-pricing-raise-prices-2027.mp4 | — |
-| 14:00 | Pinterest | Debt | "Debt feels huge? Look what’s paid." | posts/2026-12-28-pin-debt-look-whats-paid.jpg | — |
-| 18:00 | Instagram | Budget | "Money left over? It comes along." | posts/2026-12-28-ig-budget-rollover.jpg | — |
-| 18:00 | Pinterest | Budget | "Money left over? It comes along." | posts/2026-12-28-pin-budget-rollover.jpg | — |
-| 20:00 | Pinterest | Pricing | "Working for free? Price your time." | posts/2026-12-28-pin-pricing-pay-yourself.jpg | — |
+| 09:00 | Pinterest | Goal | "Motivation gone? Read your why." | posts/2026-12-28-pin-goal-read-your-why.jpg | #486502254 |
+| 10:00 | Instagram | Paycheck | "End of December? Take five." (remake) | posts/2026-12-28-ig-paycheck-monthly-review.jpg | #486502302 |
+| 10:00 | Pinterest | Paycheck | "End of December? Take five." (remake) | posts/2026-12-28-pin-paycheck-monthly-review.jpg | #486502343 |
+| 12:00 | Instagram + TikTok + YouTube Short | Pricing | "Raising prices for 2027?" | videos/reel-pricing-raise-prices-2027.mp4 | #486502407 |
+| 12:00 | Pinterest | Pricing | "Raising prices for 2027?" | videos/reel-pricing-raise-prices-2027.mp4 | #486502447 |
+| 14:00 | Pinterest | Debt | "Debt feels huge? Look what’s paid." | posts/2026-12-28-pin-debt-look-whats-paid.jpg | #486502493 |
+| 18:00 | Instagram | Budget | "Money left over? It comes along." | posts/2026-12-28-ig-budget-rollover.jpg | #486502522 |
+| 18:00 | Pinterest | Budget | "Money left over? It comes along." | posts/2026-12-28-pin-budget-rollover.jpg | #486502569 |
+| 20:00 | Pinterest | Pricing | "Working for free? Price your time." | posts/2026-12-28-pin-pricing-pay-yourself.jpg | #486502609 |
 Reel: tools/reels/raiseprice27.py + mix9.py. The old 28 Dec 10:00 Paycheck DRAFT in Metricool (#456672545) is replaced by the remake; it is still a draft and will not publish.
