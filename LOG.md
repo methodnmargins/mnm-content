@@ -356,20 +356,20 @@ Reel: tools/reels/debtplan27.py + mix9.py (same Epidemic ids as snowball, re-dow
 | 20:00 | Pinterest | Pricing | "Working for free? Price your time." | posts/2026-12-28-pin-pricing-pay-yourself.jpg | #486502609 |
 Reel: tools/reels/raiseprice27.py + mix9.py. The old 28 Dec 10:00 Paycheck DRAFT in Metricool (#456672545) is replaced by the remake; it is still a draft and will not publish.
 
-## 2026-12-29 and 30 — Family Meal Planner + Family Cleaning App, first content (MADE, NOT SCHEDULED: waiting for owner approval and a Pinterest board; payloads in tools/schedule_2026-12-29_30.json)
+## 2026-12-29 and 30 — Family Meal Planner + Family Cleaning App, first content (SCHEDULED in Metricool, owner approved 27 Dec; Pinterest board "Family Meal Planning & Chores"; payloads in tools/schedule_2026-12-29_30.json)
 | Date, Riyadh | Network | Product | File | Metricool |
 |---|---|---|---|---|
-| 29 Dec 10:00 | Instagram | Meal Planner | posts/2026-12-29-ig-meal-whats-for-dinner.jpg | — |
-| 29 Dec 10:00 | Pinterest | Meal Planner | posts/2026-12-29-pin-meal-whats-for-dinner.jpg | — |
-| 29 Dec 12:00 | Instagram + TikTok + YouTube Short | Meal Planner | videos/reel-meal-whats-for-dinner.mp4 | — |
-| 29 Dec 12:00 | Pinterest | Meal Planner | videos/reel-meal-whats-for-dinner.mp4 | — |
-| 29 Dec 14:00 | Pinterest | Meal Planner | posts/2026-12-29-pin-meal-shared-list.jpg | — |
-| 29 Dec 18:00 | Instagram | Cleaning App | posts/2026-12-29-ig-clean-whose-turn.jpg | — |
-| 29 Dec 18:00 | Pinterest | Cleaning App | posts/2026-12-29-pin-clean-whose-turn.jpg | — |
-| 30 Dec 10:00 | Instagram | Meal Planner | posts/2026-12-30-ig-meal-plan-five.jpg | — |
-| 30 Dec 10:00 | Pinterest | Meal Planner | posts/2026-12-30-pin-meal-plan-five.jpg | — |
-| 30 Dec 12:00 | Instagram + TikTok + YouTube Short | Cleaning App | videos/reel-clean-whose-turn.mp4 | — |
-| 30 Dec 12:00 | Pinterest | Cleaning App | videos/reel-clean-whose-turn.mp4 | — |
-| 30 Dec 14:00 | Pinterest | Cleaning App | posts/2026-12-30-pin-clean-five-minutes.jpg | — |
-| 30 Dec 18:00 | Instagram | Cleaning App | posts/2026-12-30-ig-clean-fair-share.jpg | — |
-| 30 Dec 18:00 | Pinterest | Cleaning App | posts/2026-12-30-pin-clean-fair-share.jpg | — |
+| 29 Dec 10:00 | Instagram | Meal Planner | posts/2026-12-29-ig-meal-whats-for-dinner.jpg | #488092971 |
+| 29 Dec 10:00 | Pinterest | Meal Planner | posts/2026-12-29-pin-meal-whats-for-dinner.jpg | #488092933 |
+| 29 Dec 12:00 | Instagram + TikTok + YouTube Short | Meal Planner | videos/reel-meal-whats-for-dinner.mp4 | #488093019 |
+| 29 Dec 12:00 | Pinterest | Meal Planner | videos/reel-meal-whats-for-dinner.mp4 | #488093305 |
+| 29 Dec 14:00 | Pinterest | Meal Planner | posts/2026-12-29-pin-meal-shared-list.jpg | #488093355 |
+| 29 Dec 18:00 | Instagram | Cleaning App | posts/2026-12-29-ig-clean-whose-turn.jpg | #488093061 |
+| 29 Dec 18:00 | Pinterest | Cleaning App | posts/2026-12-29-pin-clean-whose-turn.jpg | #488093414 |
+| 30 Dec 10:00 | Instagram | Meal Planner | posts/2026-12-30-ig-meal-plan-five.jpg | #488093111 |
+| 30 Dec 10:00 | Pinterest | Meal Planner | posts/2026-12-30-pin-meal-plan-five.jpg | #488093476 |
+| 30 Dec 12:00 | Instagram + TikTok + YouTube Short | Cleaning App | videos/reel-clean-whose-turn.mp4 | #488093179 |
+| 30 Dec 12:00 | Pinterest | Cleaning App | videos/reel-clean-whose-turn.mp4 | #488093521 |
+| 30 Dec 14:00 | Pinterest | Cleaning App | posts/2026-12-30-pin-clean-five-minutes.jpg | #488093567 |
+| 30 Dec 18:00 | Instagram | Cleaning App | posts/2026-12-30-ig-clean-fair-share.jpg | #488093233 |
+| 30 Dec 18:00 | Pinterest | Cleaning App | posts/2026-12-30-pin-clean-fair-share.jpg | #488093612 |
