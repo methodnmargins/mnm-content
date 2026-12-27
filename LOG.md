@@ -374,17 +374,18 @@ Reel: tools/reels/raiseprice27.py + mix9.py. The old 28 Dec 10:00 Paycheck DRAFT
 | 30 Dec 18:00 | Instagram | Cleaning App | posts/2026-12-30-ig-clean-fair-share.jpg | #488093233 |
 | 30 Dec 18:00 | Pinterest | Cleaning App | posts/2026-12-30-pin-clean-fair-share.jpg | #488093612 |
 
-## 2026-12-31 — Thursday, New Year’s Eve (MADE, NOT SCHEDULED: waiting for owner approval; payloads in tools/schedule_2026-12-31.json; reel is text-only)
+## 2026-12-31 — Thursday, New Year’s Eve (SCHEDULED in Metricool, owner approved 27 Dec; payloads in tools/schedule_2026-12-31.json; reel is text-only)
 Owner 27 Dec: Budget, Goal and Debt sync between phones; Paycheck and Pricing: no sync claims. The Budget "Two people" pin is the corrected follow-up to the 26 Dec pin "stays with you" (#486441986), which said "no cloud".
 | Riyadh | Network | File | Metricool |
 |---|---|---|---|
-| 09:00 | Pinterest | posts/2026-12-31-pin-paycheck-daily-number.jpg | – |
-| 10:00 | Instagram | posts/2026-12-31-ig-budget-two-people.jpg | – |
-| 10:00 | Pinterest | posts/2026-12-31-pin-budget-two-people.jpg | – |
-| 12:00 | Instagram + TikTok + YouTube Short | videos/reel-budget-two-people.mp4 | – |
-| 12:00 | Pinterest | videos/reel-budget-two-people.mp4 | – |
-| 14:00 | Pinterest | posts/2026-12-31-pin-debt-shared-plan.jpg | – |
-| 18:00 | Instagram | posts/2026-12-31-ig-goal-pick-one-word.jpg | – |
-| 18:00 | Pinterest | posts/2026-12-31-pin-goal-pick-one-word.jpg | – |
-| 20:00 | Pinterest | posts/2026-12-31-pin-pricing-wholesale.jpg | – |
+| 09:00 | Pinterest | posts/2026-12-31-pin-paycheck-daily-number.jpg | #488273900 |
+| 10:00 | Instagram | posts/2026-12-31-ig-budget-two-people.jpg | #488273965 |
+| 10:00 | Pinterest | posts/2026-12-31-pin-budget-two-people.jpg | #488274028 |
+| 12:00 | Instagram + TikTok + YouTube Short | videos/reel-budget-two-people.mp4 | #488274115 |
+| 12:00 | Pinterest | videos/reel-budget-two-people.mp4 | #488274168 |
+| 14:00 | Pinterest | posts/2026-12-31-pin-debt-shared-plan.jpg | #488274249 |
+| 18:00 | Instagram | posts/2026-12-31-ig-goal-pick-one-word.jpg | #488274330 |
+| 18:00 | Pinterest | posts/2026-12-31-pin-goal-pick-one-word.jpg | #488274392 |
+| 20:00 | Pinterest | posts/2026-12-31-pin-pricing-wholesale.jpg | #488274462 |
 Reel: tools/reels/budgettwo.py + mix9.py. Images: tools/batch_2026-12-31-images.py. Fresh demo screens: assets/*/v27-*.png.
+Owner 27 Dec: leave the old Paycheck draft (#456672545) and the 26 Dec Budget pin (#486441986) where they are.

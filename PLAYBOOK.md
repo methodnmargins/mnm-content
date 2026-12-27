@@ -36,6 +36,7 @@ Metricool is on the **Free plan: max 20 published posts per calendar month** (an
 
 ## SYNC FACTS (owner confirmed 27 Dec 2026; overrides any older "offline single file / data stays on this device" line below)
 - SYNC between phones: Family Meal Planner, Family Cleaning App, ADHD Budget Planner, ADHD Goal Planner 2027, ADHD Debt Payoff Tracker. Optional. Link a second device with a 6-digit code, no account. Works offline too. Only your devices can read the synced copy.
+- Couples angle (two people, one purchase, both phones) approved by owner 27 Dec for Budget and Debt. Do not state it as a licence term ("one purchase covers two people") without asking.
 - NO SYNC: ADHD Paycheck Planner and Pricing App. Never claim sync, sharing or two phones for these.
 - For the syncing apps never say "no cloud", "just a file", "stays on this device only". OK to say: no account, no bank login, works offline, only your devices can read it.
 - Demo sample numbers move with the date. Take a fresh screen from the live demo before using a number (27 Dec: Budget safe to spend $124.39, daily $132.79; Paycheck $634.01 left, $70.44 a day, 9 days; Debt Dec 2028, 23%; Pricing $20.95 / keeps $8.71, wholesale $10.48 / keeps $0.67).
