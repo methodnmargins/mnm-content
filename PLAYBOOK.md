@@ -96,3 +96,9 @@ Write the brand as **Method & Margins** (with s) on every image and reel. Shop U
 
 ## Repo (owner, 26 Dec 2026)
 This repo (github.com/methodnmargins/mnm-content) replaces HumairaSubhan/methodnmargin-posts. All media URLs: https://raw.githubusercontent.com/methodnmargins/mnm-content/main/<path>.
+
+## Home apps (owner, 27 Dec 2026): add these two to the rotation
+Site https://methodnmargins.com. Both: free demo in the browser with no sign-up, pay once, no subscription, no account, no ads, works offline, link a second phone with a 6-digit code (changes show within seconds while both apps are open), iPhone, iPad, Android, Mac, Windows, Chromebook. Do not claim anything about one purchase covering two people until the owner confirms.
+- **Family Meal Planner** (https://www.etsy.com/listing/4648015979/family-meal-planner-app-shared-grocery; demo https://meal.methodnmargins.com/demo/; assets/meal/; red #A02C25, cream #FBEBDC, green #2E6B3C): Tonight (dinner, who cooks, who is next, take out), Busy/Normal/Free night, week plan (type any dinner, no recipe needed, swap nights, copy last week), one shared grocery list by store section, staples, Store mode, add the week's ingredients, recipes (paste or new, filters), dinner wishes, spin, timer. Sample: Mia, Sam, Leo; chicken tacos; 5 of 7 planned.
+- **Family Cleaning App** (https://www.etsy.com/listing/4646995737/family-cleaning-app-chore-chart-cleaning; demo https://clean.methodnmargins.com/demo/; assets/clean/; magenta #A32A5D, pink #FBE4EC, green #2F9A74): Your turn, who is next, 5-minute timer, tips, swap or tomorrow, turns move on by themselves, open to anyone after 2 days, Fair share by minutes, rooms with sparkle %, wins, sticker book, house notes, spin, quick tidy. Sample: 15 chores, 81 min, 4 rooms; Mia 31, Sam 27, Leo 23 min.
+- Reels: tools/reels/homekit.py. No ADHD hashtags for these two.
