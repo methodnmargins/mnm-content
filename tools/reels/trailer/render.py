@@ -10,7 +10,7 @@ with sync_playwright() as p:
     if mode=='f':
         os.makedirs('fr',exist_ok=True)
         for x in sys.argv[2].split(','):
-            t0=time.time(); pg.evaluate(f'setT({float(x)}*.705)'); pg.screenshot(path=f'fr/{x}.jpg',type='jpeg',quality=90); print(x,round(time.time()-t0,2),end=' | ')
+            t0=time.time(); pg.evaluate(f'setT({float(x)})'); pg.screenshot(path=f'fr/{x}.jpg',type='jpeg',quality=90); print(x,round(time.time()-t0,2),end=' | ')
     else:
         a,z,out=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4]; sub=int(sys.argv[5]) if len(sys.argv)>5 else 1
         ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-framerate',str(30*sub),'-c:v','mjpeg','-i','-',*(['-vf',f'tmix=frames={sub},select=eq(mod(n\\,{sub})\\,{sub-1}),setpts=N/30/TB'] if sub>1 else []),'-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-r','30',out+'.tmp.mp4'],stdin=subprocess.PIPE)

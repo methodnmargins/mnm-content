@@ -1,0 +1,11 @@
+L=[("l1","Paying off debt can feel endless."),
+("l2","Say you have eight debts, with eight different due dates."),
+("l3","If you only pay the minimums, you'll be paying until October twenty thirty nine."),
+("l4","But what if you had a plan?"),
+("l5","With a plan, and some extra each month, you're debt free in December twenty twenty eight."),
+("l6","That's almost eleven years sooner."),
+("l7","The Debt Payoff Tracker builds that plan for you."),
+("l8","Log each payment, and watch yourself get closer to debt free."),
+("l9","Sharing debts? Link both your phones."),
+("l10","Try the free demo first. No sign up needed."),
+("l11","If you like it, pay once, and it's yours. No subscription.")]
