@@ -9,13 +9,13 @@ db=lambda v:10**(v/20)
 vo=np.zeros((N,2))
 for k,v in T.items():
     if k=='end':continue
-    x=ld(f'{TT}af_heart-{k}.wav','highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,equalizer=f=3400:t=q:w=1.2:g=1.8,deesser=i=0.25,acompressor=threshold=-22dB:ratio=2.6:attack=8:release=120:makeup=2');n=240;x[:n]*=np.linspace(0,1,n)[:,None];x[-n:]*=np.linspace(1,0,n)[:,None]
+    x=ld(f'{TT}am_fenrir-{k}.wav','highpass=f=60,equalizer=f=160:t=q:w=1:g=1,equalizer=f=3400:t=q:w=1.2:g=1.8,deesser=i=0.25,acompressor=threshold=-22dB:ratio=2.6:attack=8:release=120:makeup=2');n=240;x[:n]*=np.linspace(0,1,n)[:,None];x[-n:]*=np.linspace(1,0,n)[:,None]
     i=int(v['s']*sr);x=x[:N-i];vo[i:i+len(x)]+=x
 act=np.abs(vo).max(1)>.02;vo*=db(-18)/rms(vo[act])
 # small room
 r=np.random.default_rng(1);L=int(.5*sr);ir=r.normal(size=(L,2))*np.exp(-np.arange(L)/sr/.11)[:,None];from scipy.signal import fftconvolve,butter,sosfilt
 ir=sosfilt(butter(2,[300,5000],'band',fs=sr,output='sos'),ir,axis=0);wet=fftconvolve(vo,ir,axes=0)[:N];wet*=rms(vo)/rms(wet)*db(-21);vo+=wet
-p=ld(TT+'pad.mp3');e=np.sqrt(uniform_filter1d((p**2).mean(1),int(1.2*sr)));p=p*(1/np.maximum(e,e.max()*.06))[:,None];a=p[int(1.5*sr):int(30*sr)];X=int(4*sr);pad=np.zeros((N+sr,2));t=0;first=True
+p=ld('pad.mp3');e=np.sqrt(uniform_filter1d((p**2).mean(1),int(1.2*sr)));p=p*(1/np.maximum(e,e.max()*.06))[:,None];a=p[int(1.5*sr):int(30*sr)];X=int(4*sr);pad=np.zeros((N+sr,2));t=0;first=True
 while t<N:
     s=a.copy();f=np.sin(np.linspace(0,np.pi/2,X))[:,None]
     if not first:s[:X]*=f
@@ -31,7 +31,7 @@ def put(k,t,g,a=0,b=None,fi=.01,fo=.12,pk=True):
     if i<0:x=x[-i:];i=0
     x=x[:N-i];fx[i:i+len(x)]+=x*db(g)
 for tt,g in[(w('l1',5),-27),(w('l2',3),-28),(w('l3',6),-28),(w('l5',0)-.1,-27),(w('l7',0)-.2,-27),(w('l8',3),-30),(w('l9',0)-.2,-29),(w('l11',0)-.2,-28)]:put('swoosh',tt,g)
-for i in range(8):put('tap',w('l2',3)+.12+i*.087,-31)
+for i in range(8):put('tap',w('l2',3)+.14+i*.1035,-31)
 put('tick',w('l3',6)+.05,-30,0,min(3.3,w('l3',11)-w('l3',6)),.05,.3,False);put('tick',w('l5',8),-30,0,w('l5',13)-w('l5',8),.05,.2,False)
 p0=3.29;put('riser',T['l4']['s']-.3,-27,p0-1.9,p0,.8,.08,False)
 put('chime',w('l5',13)+.05,-23);put('tap',w('l8',2),-23);put('chime',T['l8']['e']-.25,-28);put('tap',w('l10',2),-23);put('chime',T['l11']['s']+1.5,-27)

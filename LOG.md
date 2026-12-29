@@ -390,9 +390,10 @@ Owner 27 Dec: Budget, Goal and Debt sync between phones; Paycheck and Pricing: n
 Reel: tools/reels/budgettwo.py + mix9.py. Images: tools/batch_2026-12-31-images.py. Fresh demo screens: assets/*/v27-*.png.
 Owner 27 Dec: leave the old Paycheck draft (#456672545) and the 26 Dec Budget pin (#486441986) where they are.
 
-## Debt trailer (v2, 30 Dec, MADE, NOT SCHEDULED: waiting for owner approval)
-File: videos/reel-debt-trailer-know-your-finish-line.mp4 · 38.9 s, 1080x1920. Launch-trailer style from the owner's reference reel.
+## Debt trailer (v3, 30 Dec, MADE, NOT SCHEDULED: waiting for owner approval)
+File: videos/reel-debt-trailer-know-your-finish-line.mp4 · 47.5 s, 1080x1920. Launch-trailer style from the owner's reference reel.
 Owner feedback on v1: did not like the piano beat, captions were hard to follow, wanted the free demo in it. v2: narrator (Kokoro voice af_heart, free, offline) + soft synth pad, no beat; captions = the spoken words, always at the same height; free demo scene and "Try the free demo first" button.
+v3 (current): owner said v2 was too fast and asked for a male voice. Kokoro am_fenrir at speed 0.82, longer pauses, slower caption and camera movement. Same script.
 Script: Paying off debt can feel endless. Say you have eight debts, with eight different due dates. If you only pay the minimums, you'll be paying until October 2039. But what if you had a plan? With a plan, and some extra each month, you're debt-free in December 2028. That's almost 11 years sooner. The Debt Payoff Tracker builds that plan for you. Log each payment, and watch yourself get closer to debt-free. Sharing debts? Link both your phones. Try the free demo first. No sign-up needed. If you like it, pay once, and it's yours. No subscription.
 Sample numbers (live demo, 30 Dec): minimums only Oct 2039 (12 years 11 months), plan Dec 2028 (2 years 1 month, 10 years 10 months sooner), $1,850 a month vs $1,186.83 minimums, 8 debts.
-Source: tools/reels/trailer/ (gen.py voice, three.js + esbuild picture, mix2.py sound). Epidemic sounds are re-downloaded for each new version.
+Source: tools/reels/trailer/ (gen.py voice, three.js + esbuild picture, mix3.py sound). Epidemic sounds are re-downloaded for each new version.

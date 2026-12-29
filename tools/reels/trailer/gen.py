@@ -4,7 +4,7 @@ from kokoro_onnx import Kokoro
 from pocketsphinx import Decoder
 from lines import L
 k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin');v,spd=sys.argv[1],float(sys.argv[2]);out={}
-free=Decoder(samprate=16000)
+free=Decoder(samprate=16000,loglevel='FATAL')
 for n,t in L:
     x,sr=k.create(t,voice=v,speed=spd,lang='en-us');e=np.abs(x);i=np.where(e>.012)[0];x=x[max(0,i[0]-480):i[-1]+2400]
     sf.write(f'{v}-{n}.wav',x,sr);y=np.concatenate([np.zeros(1600),resample_poly(x,2,3),np.zeros(3200)]);p=(np.clip(y,-1,1)*32767).astype(np.int16).tobytes()
