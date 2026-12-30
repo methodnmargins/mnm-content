@@ -390,7 +390,8 @@ Owner 27 Dec: Budget, Goal and Debt sync between phones; Paycheck and Pricing: n
 Reel: tools/reels/budgettwo.py + mix9.py. Images: tools/batch_2026-12-31-images.py. Fresh demo screens: assets/*/v27-*.png.
 Owner 27 Dec: leave the old Paycheck draft (#456672545) and the 26 Dec Budget pin (#486441986) where they are.
 
-## Debt trailer (v4, 30 Dec, MADE, NOT SCHEDULED: waiting for owner approval)
+## Debt trailer (v4, 30 Dec, SCHEDULED in Metricool for Fri 1 Jan 2027, owner approved 30 Dec)
+Metricool: 12:00 Riyadh, Instagram + TikTok + YouTube Short #493734386; Pinterest video pin #493734419 (opens the free demo, not Etsy). Cover = ending screen (44.0 s).
 File: videos/reel-debt-trailer-know-your-finish-line.mp4 · 45 s, 1080x1920. Launch-trailer style from the owner's reference reel.
 Owner feedback on v1: did not like the piano beat, captions were hard to follow, wanted the free demo in it. v2: narrator (Kokoro voice af_heart, free, offline) + soft synth pad, no beat; captions = the spoken words, always at the same height; free demo scene and "Try the free demo first" button.
 v4 (current): narration is the owner’s own ElevenLabs recording (audio/debt-trailer-voiceover.mp3, "Aeon, calm professional male narrator"). New ending: sunrise, large phone with the app, one button "Try the free demo", "Link in bio" + shop link.
