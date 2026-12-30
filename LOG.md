@@ -423,3 +423,18 @@ Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited
 - Proposed dates as in the 30 Dec entry (Mon/Wed/Fri, 4 to 27 Jan 2027). Metricool ids: add here after scheduling.
 - 31 Dec, later: owner rejected the synth bed and 5 other tracks, chose Wholesome (reels 5, 4, 3, 8), Local Forecast - Elevator (0, 6, 2, 1) and Wallpaper (7, 10, 9), very soft. All 11 videos remixed, credits added to captions.md. Still waiting for approval to schedule.
 - 31 Dec, later: owner asked for a clean-shaven white male character instead of the woman. Redrawn in 10 reels (reel 3 has no character). Music unchanged. Still waiting for approval to schedule.
+
+## 2-12 Jan 2027: 11 explainer reels SCHEDULED (owner: one every day), 12:00 Riyadh / 14:00 PKT
+First id = Instagram + TikTok + YouTube, second id = Pinterest.
+- Sat 2 Jan, reel 5 Goal: 495013803, 495013868
+- Sun 3 Jan, reel 0 $97 debt: 495014110, 495014176
+- Mon 4 Jan, reel 7 daily interest: 495014328, 495014422
+- Tue 5 Jan, reel 4 Budget: 495014604, 495014689
+- Wed 6 Jan, reel 6 Meal: 495014853, 495014933
+- Thu 7 Jan, reel 10 extra paycheck: 495015093, 495015182
+- Fri 8 Jan, reel 2 Pricing: 495015369, 495015463
+- Sat 9 Jan, reel 3 debt box: 495015677, 495015760
+- Sun 10 Jan, reel 9 markup vs margin: 495015925, 495016023
+- Mon 11 Jan, reel 1 Paycheck: 495016125, 495016213
+- Tue 12 Jan, reel 8 smallest vs highest: 495016395, 495016470
+Explainer pins (7, 10, 9, 8) link to methodnmargins.com. Next free day: Wed 13 Jan.
