@@ -40,12 +40,12 @@ Did you know how much of your payment is interest? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4630424586/adhd-debt-payoff-tracker-app-snowball
 
-🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #debtpayoff #debtfreejourney #creditcarddebt #moneytips #adhdmoney #debtsnowball
 
 **Pinterest title:** Where Your Credit Card Payment Really Goes
-**Pinterest text:** Interest takes its cut first, and only what is left pays off your debt. See why a small extra payment does so much, then try the free Debt Payoff Tracker demo. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** Interest takes its cut first, and only what is left pays off your debt. See why a small extra payment does so much, then try the free Debt Payoff Tracker demo. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 7 · Your credit card charges you every single day · Fri 8 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -61,12 +61,12 @@ Save this for your next payday 🔖
 
 When do you pay your card: on payday or on the due date? 👇
 
-🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #creditcardtips #creditcarddebt #personalfinance #moneytips #debtfreejourney #financialliteracy
 
 **Pinterest title:** Your Credit Card Charges You Interest Every Day
-**Pinterest text:** If you carry a balance, most cards count interest daily. Paying a few weeks sooner can save you money. Save this for your next payday. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** If you carry a balance, most cards count interest daily. Paying a few weeks sooner can save you money. Save this for your next payday. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 4 · Why are you broke a week after payday? · Mon 11 Jan · Budget Planner
 **Instagram, TikTok, YouTube**
@@ -159,12 +159,12 @@ What do you make? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4593765609/product-pricing-app-for-small-business
 
-🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #etsyseller #handmadebusiness #pricingstrategy #candlebusiness #smallbusinesstips #etsytips
 
 **Pinterest title:** What You Really Keep From a $20.95 Candle
-**Pinterest text:** Costs and fees come out first, and a sale can take almost half your profit. Check your own numbers with the free Pricing App demo. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** Costs and fees come out first, and a sale can take almost half your profit. Check your own numbers with the free Pricing App demo. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 3 · The box on your statement you've never read · Wed 20 Jan · Debt Payoff Tracker
 **Instagram, TikTok, YouTube**
@@ -185,12 +185,12 @@ Go look at yours. What does it say? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4630424586/adhd-debt-payoff-tracker-app-snowball
 
-🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #debtpayoff #creditcarddebt #debtfreejourney #minimumpayment #moneytips #debtfreecommunity
 
 **Pinterest title:** The Box on Your Card Statement You Need to Read
-**Pinterest text:** The Minimum Payment Warning shows how long your debt will last. Find your own finish date with the free Debt Payoff Tracker demo. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** The Minimum Payment Warning shows how long your debt will last. Find your own finish date with the free Debt Payoff Tracker demo. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 9 · A 50% markup is not a 50% profit · Fri 22 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -206,12 +206,12 @@ Save this for the next time you set a price 🔖
 
 Did you mix these two up before? 👇
 
-🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #pricingtips #handmadebusiness #etsyseller #smallbusinesstips #profitmargin #sellhandmade
 
 **Pinterest title:** Markup vs Margin: The Mistake That Makes You Charge Too Little
-**Pinterest text:** A 50% markup leaves you with a 33% margin. See the difference in under a minute, and save it for your next price. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** A 50% markup leaves you with a 33% margin. See the difference in under a minute, and save it for your next price. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 1 · Your bank balance is lying to you · Mon 25 Jan · Paycheck Planner
 **Instagram, TikTok, YouTube**
@@ -230,12 +230,12 @@ Do you check your balance before you spend? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4618516549/adhd-paycheck-budget-planner-app-for
 
-🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #paychecktopaycheck #paycheckbudget #adhdbudget #budgetingtips #moneytips #paydayroutine
 
 **Pinterest title:** Your Bank Balance Is Lying to You
-**Pinterest text:** Bills you have not paid yet still look like your money. Take them out, divide by the days to payday, and spend that. Try the free Paycheck Planner demo. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** Bills you have not paid yet still look like your money. Take them out, divide by the days to payday, and spend that. Try the free Paycheck Planner demo. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 8 · Smallest debt first, or highest interest? · Wed 27 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -253,9 +253,9 @@ The best one is the one you'll finish. Save this for later 🔖
 
 Which one are you? 👇
 
-🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
 
 #debtsnowball #debtavalanche #debtpayoff #debtfreejourney #personalfinance #moneytips
 
 **Pinterest title:** Debt Snowball vs Avalanche: We Tested Both
-**Pinterest text:** One gives you a quick win, the other saves a little more interest. See which one fits you, and save it for later. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+**Pinterest text:** One gives you a quick win, the other saves a little more interest. See which one fits you, and save it for later. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
