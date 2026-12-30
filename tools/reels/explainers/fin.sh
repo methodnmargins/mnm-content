@@ -1,0 +1,4 @@
+D=/home/claude/methodnmargins/mnm-content/videos/explainers
+set -- 0 97-dollar-payment 1 bank-balance-lying 2 candle-you-kept 3 box-on-statement 4 broke-after-payday 5 quit-by-february 6 whats-for-dinner 7 charged-every-day 8 smallest-or-highest 9 markup-not-margin 10 extra-paycheck
+while [ $# -gt 0 ]; do f=$D/reel-$(printf %02d $1)-$2.mp4; ffmpeg -y -v error -i seg/$1.mp4 -i out/mix$1.wav -map 0:v -map 1:a -c:v libx264 -preset medium -crf 20 -maxrate 10M -bufsize 20M -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart $f; 
+l=$(ffmpeg -nostats -i $f -af ebur128=peak=true -f null - 2>&1 | awk '/Integrated/{g=1} g&&/I:/{i=$2} /Peak:/{p=$2} END{print i,p}'); echo "$(basename $f) $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f) $(du -k $f|cut -f1)KB LUFS/peak $l"; shift 2; done

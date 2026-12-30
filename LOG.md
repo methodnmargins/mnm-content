@@ -415,4 +415,9 @@ Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited
 - Owner chose style 2 (hand-drawn) and approved the 10-reel plan ("go"). Scripts, posting order and number sources: https://claude.ai/artifact/V5CPAUZwRs1KXT3oFHgXnM (the owner may edit it; read it again before building).
 - Waiting for the owner's ElevenLabs recordings, files reel-00 to reel-10.
 - Proposed: 4 Jan Goal (5), 6 Jan $97 debt (0), 8 Jan daily interest (7), 11 Jan Budget (4), 13 Jan Meal (6), 15 Jan extra paycheck (10), 18 Jan Pricing (2), 20 Jan debt box (3), 22 Jan markup vs margin (9), 25 Jan Paycheck (1), 27 Jan smallest vs highest interest (8).
-- Caption notes: reel 5 computer or Android, never iPhone; reel 3 US cards; reel 6 no ADHD hashtags; reel 1 and 2 never claim sync.
+- Caption notes: reel 5 say it works on iPhone; reel 3 US cards; reel 6 no ADHD hashtags; reel 1 and 2 never claim sync.
+
+## 31 Dec 2026: 11 hand-drawn explainer reels built (WAITING FOR APPROVAL, not scheduled)
+- Owner sent all 11 recordings (audio/explainers/) and confirmed the Goal Planner works on iPhone.
+- Videos: videos/explainers/reel-00 to reel-10 (1080x1920, 36-45 s, about -15 LUFS). Captions: videos/explainers/captions.md. Source: tools/reels/explainers/.
+- Proposed dates as in the 30 Dec entry (Mon/Wed/Fri, 4 to 27 Jan 2027). Metricool ids: add here after scheduling.
