@@ -103,7 +103,7 @@ Because it's five questions, not one:
 🧊 What's in the fridge?
 🛒 What do we need to buy?
 ⏰ How long do we have?
-👩‍🍳 Who's cooking?
+🧑‍🍳 Who's cooking?
 
 Answer them once, for ten minutes on the weekend. Boring dinners count. Tacos definitely count 🌮
 

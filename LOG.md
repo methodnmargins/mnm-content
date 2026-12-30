@@ -423,3 +423,4 @@ Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited
 - Proposed dates as in the 30 Dec entry (Mon/Wed/Fri, 4 to 27 Jan 2027). Metricool ids: add here after scheduling.
 - 31 Dec, music changed: owner picked Wholesome (reels 5, 4, 2, 1), Local Forecast (7, 6, 9) and Wallpaper (0, 10, 3, 8). Reels remixed, credit lines added to captions.md. Still WAITING FOR APPROVAL to schedule.
 - 31 Dec, later: owner rejected the synth bed and 5 other tracks, chose Wholesome (reels 5, 4, 3, 8), Local Forecast - Elevator (0, 6, 2, 1) and Wallpaper (7, 10, 9), very soft. All 11 videos remixed, credits added to captions.md. Still waiting for approval to schedule.
+- 31 Dec, later: owner asked for a clean-shaven white male character instead of the woman. Redrawn in 10 reels (reel 3 has no character). Music unchanged. Still waiting for approval to schedule.
