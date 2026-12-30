@@ -399,3 +399,8 @@ v3: owner said v2 was too fast and asked for a male voice. Kokoro am_fenrir at s
 Script: Paying off debt can feel endless. Say you have eight debts, with eight different due dates. If you only pay the minimums, you'll be paying until October 2039. But what if you had a plan? With a plan, and some extra each month, you're debt-free in December 2028. That's almost 11 years sooner. The Debt Payoff Tracker builds that plan for you. Log each payment, and watch yourself get closer to debt-free. Sharing debts? Link both your phones. Try the free demo first. No sign-up needed. If you like it, pay once, and it's yours. No subscription.
 Sample numbers (live demo, 30 Dec): minimums only Oct 2039 (12 years 11 months), plan Dec 2028 (2 years 1 month, 10 years 10 months sooner), $1,850 a month vs $1,186.83 minimums, 8 debts.
 Source: tools/reels/trailer/ (user_align.py word timings, three.js + esbuild picture, mix4.py sound). Epidemic sounds are re-downloaded for each new version.
+
+## Style samples (30 Dec, for owner to choose ONE new reel style; NOT for scheduling)
+Owner wants reels that open with a viewer's real problem and explain it. Same script in 3 looks, 37 s: videos/style-samples/style-1-3d-cinematic.mp4, style-2-hand-drawn-sketch.mp4, style-3-cartoon-characters.mp4.
+Topic: "You paid $97. But your debt only went down $32." Sample travel card $3,184.22 at 24.49%: interest $64.98 a month, minimum $96.83, so $31.85 to the debt; with $50 extra $81.85.
+Voice: free Kokoro am_fenrir (placeholder; owner can record in ElevenLabs). Source: tools/reels/styles/.
