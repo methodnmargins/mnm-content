@@ -404,3 +404,9 @@ Source: tools/reels/trailer/ (user_align.py word timings, three.js + esbuild pic
 Owner wants reels that open with a viewer's real problem and explain it. Same script in 3 looks, 37 s: videos/style-samples/style-1-3d-cinematic.mp4, style-2-hand-drawn-sketch.mp4, style-3-cartoon-characters.mp4.
 Topic: "You paid $97. But your debt only went down $32." Sample travel card $3,184.22 at 24.49%: interest $64.98 a month, minimum $96.83, so $31.85 to the debt; with $50 extra $81.85.
 Voice: free Kokoro am_fenrir (placeholder; owner can record in ElevenLabs). Source: tools/reels/styles/.
+
+## Two more style samples (30 Dec; owner rejected styles 1–3 and the "$97" hook: looked AI; NOT for scheduling yet)
+Owner: must not look AI, high end, good hook. So: no AI voice, no characters; realistic objects, real recorded sounds, 24 fps, handheld feel.
+- videos/style-samples/type-4-statement-on-the-desk.mp4 (27 s): "There's a box on your credit card statement you've probably never read." US Minimum Payment Warning (15 U.S.C. 1637(b)(11): months to repay at minimum, and the 36-month payment). Sample: $3,184.22 at 24.49%, minimum = interest + 1%, floor $35: 157 months (13 years), $8,109. $125.75 for 36 months: $4,527. Difference to the first minimum ($96.83) = $29. US only.
+- videos/style-samples/type-5-printed-receipt.mp4 (27.5 s): "Your bank balance is lying to you." 1,284.01 minus 650.00 already owed = 634.01, 9 days, $70.44 a day (matches the Paycheck demo sample of 27 Dec).
+Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited in Python).
