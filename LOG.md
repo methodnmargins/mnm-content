@@ -410,3 +410,9 @@ Owner: must not look AI, high end, good hook. So: no AI voice, no characters; re
 - videos/style-samples/type-4-statement-on-the-desk.mp4 (27 s): "There's a box on your credit card statement you've probably never read." US Minimum Payment Warning (15 U.S.C. 1637(b)(11): months to repay at minimum, and the 36-month payment). Sample: $3,184.22 at 24.49%, minimum = interest + 1%, floor $35: 157 months (13 years), $8,109. $125.75 for 36 months: $4,527. Difference to the first minimum ($96.83) = $29. US only.
 - videos/style-samples/type-5-printed-receipt.mp4 (27.5 s): "Your bank balance is lying to you." 1,284.01 minus 650.00 already owed = 634.01, 9 days, $70.44 a day (matches the Paycheck demo sample of 27 Dec).
 Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited in Python).
+
+## 30 Dec 2026: hand-drawn explainer series planned (nothing scheduled yet)
+- Owner chose style 2 (hand-drawn) and approved the 10-reel plan ("go"). Scripts, posting order and number sources: https://claude.ai/artifact/V5CPAUZwRs1KXT3oFHgXnM (the owner may edit it; read it again before building).
+- Waiting for the owner's ElevenLabs recordings, files reel-00 to reel-10.
+- Proposed: 4 Jan Goal (5), 6 Jan $97 debt (0), 8 Jan daily interest (7), 11 Jan Budget (4), 13 Jan Meal (6), 15 Jan extra paycheck (10), 18 Jan Pricing (2), 20 Jan debt box (3), 22 Jan markup vs margin (9), 25 Jan Paycheck (1), 27 Jan smallest vs highest interest (8).
+- Caption notes: reel 5 computer or Android, never iPhone; reel 3 US cards; reel 6 no ADHD hashtags; reel 1 and 2 never claim sync.

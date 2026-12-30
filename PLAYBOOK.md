@@ -110,3 +110,10 @@ Site https://methodnmargins.com. Both: free demo in the browser with no sign-up,
 - **Family Cleaning App** (https://www.etsy.com/listing/4646995737/family-cleaning-app-chore-chart-cleaning; demo https://clean.methodnmargins.com/demo/; assets/clean/; magenta #A32A5D, pink #FBE4EC, green #2F9A74): Your turn, who is next, 5-minute timer, tips, swap or tomorrow, turns move on by themselves, open to anyone after 2 days, Fair share by minutes, rooms with sparkle %, wins, sticker book, house notes, spin, quick tidy. Sample: 15 chores, 81 min, 4 rooms; Mia 31, Sam 27, Leo 23 min.
 - Reels: tools/reels/homekit.py. No ADHD hashtags for these two.
 - Pinterest board for both home apps: "Family Meal Planning & Chores" -> 1072560536196901381.
+
+## Reel style v4 (owner, 30 Dec 2026): hand-drawn explainers, REPLACES earlier reel styles
+- Style: hand-drawn sketch explainer (sample: videos/style-samples/style-2-hand-drawn-sketch*, source: tools/reels/styles/b.js, b.html, common.js, mixs.py, render.py).
+- Hook = a real problem the viewer has; the reel answers it. 35-45 s, calm pace, full-sentence captions that match the voice, soft pad (no piano beat).
+- Voice: owner records in ElevenLabs (Aeon, calm professional male narrator). Build only after the recordings arrive.
+- Mix: about 2 product reels, then 1 pure explainer. Product reels end "Try the free demo first. If you like it, you pay once. Link in bio." Explainers name no product: save line + small Method & Margins name.
+- Three reels a week (Mon, Wed, Fri). Show reel + caption for approval before scheduling.
