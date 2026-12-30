@@ -17,10 +17,12 @@ What's your 2-minute version? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4632940962/adhd-goal-planner-2027-digital-habit
 
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #goalsetting #habits #adhdplanner #newyeargoals #2027goals #digitalplanner
 
 **Pinterest title:** Why You Quit Every Goal by February (and the 2-Minute Fix)
-**Pinterest text:** Your first step was too big. Make a version that takes two minutes, and let it count on bad days too. Try the free demo of the Goal Planner first.
+**Pinterest text:** Your first step was too big. Make a version that takes two minutes, and let it count on bad days too. Try the free demo of the Goal Planner first. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 0 · Where did $65 of your payment go? · Wed 6 Jan · Debt Payoff Tracker
 **Instagram, TikTok, YouTube**
@@ -38,10 +40,12 @@ Did you know how much of your payment is interest? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4630424586/adhd-debt-payoff-tracker-app-snowball
 
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #debtpayoff #debtfreejourney #creditcarddebt #moneytips #adhdmoney #debtsnowball
 
 **Pinterest title:** Where Your Credit Card Payment Really Goes
-**Pinterest text:** Interest takes its cut first, and only what is left pays off your debt. See why a small extra payment does so much, then try the free Debt Payoff Tracker demo.
+**Pinterest text:** Interest takes its cut first, and only what is left pays off your debt. See why a small extra payment does so much, then try the free Debt Payoff Tracker demo. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 7 · Your credit card charges you every single day · Fri 8 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -57,10 +61,12 @@ Save this for your next payday 🔖
 
 When do you pay your card: on payday or on the due date? 👇
 
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #creditcardtips #creditcarddebt #personalfinance #moneytips #debtfreejourney #financialliteracy
 
 **Pinterest title:** Your Credit Card Charges You Interest Every Day
-**Pinterest text:** If you carry a balance, most cards count interest daily. Paying a few weeks sooner can save you money. Save this for your next payday.
+**Pinterest text:** If you carry a balance, most cards count interest daily. Paying a few weeks sooner can save you money. Save this for your next payday. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 4 · Why are you broke a week after payday? · Mon 11 Jan · Budget Planner
 **Instagram, TikTok, YouTube**
@@ -80,10 +86,12 @@ Which day does your money run out? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4623156731/adhd-budget-planner-app-safe-to-spend
 
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #budgeting #adhdbudget #paydayroutine #moneytips #budgetplanner #safetospend
 
 **Pinterest title:** Broke a Week After Payday? Use This One Number
-**Pinterest text:** Divide the money you have left by the days until payday. That one number beats a stricter budget. Try the free Budget Planner demo first.
+**Pinterest text:** Divide the money you have left by the days until payday. That one number beats a stricter budget. Try the free Budget Planner demo first. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 6 · Why is "what's for dinner?" so exhausting? · Wed 13 Jan · Family Meal Planner
 **Instagram, TikTok, YouTube**
@@ -105,10 +113,12 @@ What's your easiest dinner? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4648015979/family-meal-planner-app-shared-grocery
 
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #mealplanning #familymeals #whatsfordinner #momlife #dinnerideas #grocerylist
 
 **Pinterest title:** Why "What's for Dinner?" Is So Exhausting
-**Pinterest text:** It is really five questions, every night. Answer them once a week instead. Try the free Family Meal Planner demo with a shared grocery list.
+**Pinterest text:** It is really five questions, every night. Answer them once a week instead. Try the free Family Meal Planner demo with a shared grocery list. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 10 · Two months a year, you get an extra paycheck · Fri 15 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -124,10 +134,12 @@ Mark them now, and decide where that money goes before it arrives.
 
 Save this 🔖 Where would your extra paycheck go? 👇
 
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #biweeklypay #paydaytips #budgetingtips #personalfinance #moneytips #savingmoney
 
 **Pinterest title:** How to Find Your 3-Paycheck Months in 2027
-**Pinterest text:** If you are paid every two weeks, some months have three paydays. Mark them on your calendar now and decide where the extra one goes.
+**Pinterest text:** If you are paid every two weeks, some months have three paydays. Mark them on your calendar now and decide where the extra one goes. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 2 · You sold a $20.95 candle. You kept $8.71. · Mon 18 Jan · Pricing App
 **Instagram, TikTok, YouTube**
@@ -147,10 +159,12 @@ What do you make? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4593765609/product-pricing-app-for-small-business
 
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #etsyseller #handmadebusiness #pricingstrategy #candlebusiness #smallbusinesstips #etsytips
 
 **Pinterest title:** What You Really Keep From a $20.95 Candle
-**Pinterest text:** Costs and fees come out first, and a sale can take almost half your profit. Check your own numbers with the free Pricing App demo.
+**Pinterest text:** Costs and fees come out first, and a sale can take almost half your profit. Check your own numbers with the free Pricing App demo. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 3 · The box on your statement you've never read · Wed 20 Jan · Debt Payoff Tracker
 **Instagram, TikTok, YouTube**
@@ -171,10 +185,12 @@ Go look at yours. What does it say? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4630424586/adhd-debt-payoff-tracker-app-snowball
 
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #debtpayoff #creditcarddebt #debtfreejourney #minimumpayment #moneytips #debtfreecommunity
 
 **Pinterest title:** The Box on Your Card Statement You Need to Read
-**Pinterest text:** The Minimum Payment Warning shows how long your debt will last. Find your own finish date with the free Debt Payoff Tracker demo.
+**Pinterest text:** The Minimum Payment Warning shows how long your debt will last. Find your own finish date with the free Debt Payoff Tracker demo. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 9 · A 50% markup is not a 50% profit · Fri 22 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -190,10 +206,12 @@ Save this for the next time you set a price 🔖
 
 Did you mix these two up before? 👇
 
+🎵 "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #pricingtips #handmadebusiness #etsyseller #smallbusinesstips #profitmargin #sellhandmade
 
 **Pinterest title:** Markup vs Margin: The Mistake That Makes You Charge Too Little
-**Pinterest text:** A 50% markup leaves you with a 33% margin. See the difference in under a minute, and save it for your next price.
+**Pinterest text:** A 50% markup leaves you with a 33% margin. See the difference in under a minute, and save it for your next price. Music: "Local Forecast - Elevator" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 1 · Your bank balance is lying to you · Mon 25 Jan · Paycheck Planner
 **Instagram, TikTok, YouTube**
@@ -212,10 +230,12 @@ Do you check your balance before you spend? 👇
 
 🛒 Link in bio · https://www.etsy.com/listing/4618516549/adhd-paycheck-budget-planner-app-for
 
+🎵 "Wholesome" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #paychecktopaycheck #paycheckbudget #adhdbudget #budgetingtips #moneytips #paydayroutine
 
 **Pinterest title:** Your Bank Balance Is Lying to You
-**Pinterest text:** Bills you have not paid yet still look like your money. Take them out, divide by the days to payday, and spend that. Try the free Paycheck Planner demo.
+**Pinterest text:** Bills you have not paid yet still look like your money. Take them out, divide by the days to payday, and spend that. Try the free Paycheck Planner demo. Music: "Wholesome" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Reel 8 · Smallest debt first, or highest interest? · Wed 27 Jan · explainer
 **Instagram, TikTok, YouTube**
@@ -233,7 +253,9 @@ The best one is the one you'll finish. Save this for later 🔖
 
 Which one are you? 👇
 
+🎵 "Wallpaper" Kevin MacLeod (incompetech.com), edited. Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
 #debtsnowball #debtavalanche #debtpayoff #debtfreejourney #personalfinance #moneytips
 
 **Pinterest title:** Debt Snowball vs Avalanche: We Tested Both
-**Pinterest text:** One gives you a quick win, the other saves a little more interest. See which one fits you, and save it for later.
+**Pinterest text:** One gives you a quick win, the other saves a little more interest. See which one fits you, and save it for later. Music: "Wallpaper" Kevin MacLeod (incompetech.com), edited, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

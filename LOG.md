@@ -421,3 +421,4 @@ Source: tools/reels/real/ (three.js stills with soft light and lens blur, edited
 - Owner sent all 11 recordings (audio/explainers/) and confirmed the Goal Planner works on iPhone.
 - Videos: videos/explainers/reel-00 to reel-10 (1080x1920, 36-45 s, about -15 LUFS). Captions: videos/explainers/captions.md. Source: tools/reels/explainers/.
 - Proposed dates as in the 30 Dec entry (Mon/Wed/Fri, 4 to 27 Jan 2027). Metricool ids: add here after scheduling.
+- 31 Dec, music changed: owner picked Wholesome (reels 5, 4, 2, 1), Local Forecast (7, 6, 9) and Wallpaper (0, 10, 3, 8). Reels remixed, credit lines added to captions.md. Still WAITING FOR APPROVAL to schedule.
