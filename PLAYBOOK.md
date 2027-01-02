@@ -127,5 +127,5 @@ Site https://methodnmargins.com. Both: free demo in the browser with no sign-up,
 - Very little text: 2-line headline (Gloock) that is a real viewer problem, one short line under it (Inter Tight), brand and shop link small at the bottom. No stickers, pills or badges.
 - App screens are real captures from the live demos; old date lines are removed. Render 1440x2160 once, crop for IG 1440x1800. About 5 min per scene: bl/bin/python scenes.py <names> 100 64, then type.py.
 
-## Image style: graphic posters (2 Jan 2027, owner: "like before but better"; AWAITING APPROVAL)
+## Image style: graphic posters (2 Jan 2027, owner: "like before but better"; APPROVED 2 Jan)
 - tools/posters/posters.py (HTML, 1080x1350 and 1080x1620 at 2x). Flat bold colour, two-tone DM Serif headline, ONE idea drawn from real app content per product, a different layout each time. No tilted cards, round stickers, handwriting, swooshes or pill buttons (the December template).

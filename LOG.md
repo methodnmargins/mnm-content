@@ -451,14 +451,14 @@ One product a day, 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: po
 | 8 Jan | Pricing | "Are you charging enough?" | posts/2027-01-08-{ig,pin}-pricing-premium.jpg | #499154675 | #499154733 |
 | 9 Jan | Cleaning | "Tired of asking?" | posts/2027-01-09-{ig,pin}-clean-premium.jpg | #499154785 | #499154830 |
 
-## 2027-01-10 to 16 — graphic posters (AWAITING OWNER APPROVAL, not scheduled)
-Proposed 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: posts/2027-01-posters-captions.md. Sample numbers from the live demos on 2 Jan.
-| Day | Product | Hook | Files |
-|---|---|---|---|
-| 10 Jan | Debt | "One gone. Eight to go." | posts/2027-01-10-{ig,pin}-debt-poster.jpg |
-| 11 Jan | Goal | "13 days missed. 17 still count." | posts/2027-01-11-{ig,pin}-goal-poster.jpg |
-| 12 Jan | Cleaning | "Always you? Not today." | posts/2027-01-12-{ig,pin}-clean-poster.jpg |
-| 13 Jan | Paycheck | "$634 left. $211 a day." | posts/2027-01-13-{ig,pin}-paycheck-poster.jpg |
-| 14 Jan | Pricing | "Sold for $20.95. What do you keep?" | posts/2027-01-14-{ig,pin}-pricing-poster.jpg |
-| 15 Jan | Budget | "“It’s only $35.” Is it, though?" | posts/2027-01-15-{ig,pin}-budget-poster.jpg |
-| 16 Jan | Meal | "5 p.m. panic? Read the menu." | posts/2027-01-16-{ig,pin}-meal-poster.jpg |
+## 2027-01-03 to 09, evenings — graphic posters (SCHEDULED in Metricool, owner approved 2 Jan: same week as the premium set)
+18:00 Riyadh / 20:00 PKT, Instagram + Pinterest. Captions: posts/2027-01-posters-captions.md. Sample numbers from the live demos on 2 Jan. Order avoids the same app twice in one day.
+| Day | Product | Hook | Files | IG id | Pin id |
+|---|---|---|---|---|---|
+| 3 Jan | Cleaning | "Always you? Not today." | posts/2027-01-03-{ig,pin}-clean-poster.jpg | #499163535 | #499163597 |
+| 4 Jan | Pricing | "Sold for $20.95. What do you keep?" | posts/2027-01-04-{ig,pin}-pricing-poster.jpg | #499163646 | #499163700 |
+| 5 Jan | Goal | "13 days missed. 17 still count." | posts/2027-01-05-{ig,pin}-goal-poster.jpg | #499163733 | #499163768 |
+| 6 Jan | Paycheck | "$634 left. $211 a day." | posts/2027-01-06-{ig,pin}-paycheck-poster.jpg | #499163808 | #499163867 |
+| 7 Jan | Budget | "“It’s only $35.” Is it, though?" | posts/2027-01-07-{ig,pin}-budget-poster.jpg | #499163935 | #499163996 |
+| 8 Jan | Debt | "One gone. Eight to go." | posts/2027-01-08-{ig,pin}-debt-poster.jpg | #499164039 | #499164092 |
+| 9 Jan | Meal | "5 p.m. panic? Read the menu." | posts/2027-01-09-{ig,pin}-meal-poster.jpg | #499164150 | #499164189 |
