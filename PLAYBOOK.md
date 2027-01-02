@@ -126,3 +126,6 @@ Site https://methodnmargins.com. Both: free demo in the browser with no sign-up,
 - A real 3D set rendered in Blender Cycles (tools/studio3d: lib3d.py = phone, lights, props; scenes.py = one set per product; type.py = headline + footer; screens/ = clean app screens). One colour world per product, window-light shadow, one real object that tells the story (coins, pay envelope, cut card, steps + flag, candle + price tag, dinner plate, dishes + bubbles).
 - Very little text: 2-line headline (Gloock) that is a real viewer problem, one short line under it (Inter Tight), brand and shop link small at the bottom. No stickers, pills or badges.
 - App screens are real captures from the live demos; old date lines are removed. Render 1440x2160 once, crop for IG 1440x1800. About 5 min per scene: bl/bin/python scenes.py <names> 100 64, then type.py.
+
+## Image style: graphic posters (2 Jan 2027, owner: "like before but better"; AWAITING APPROVAL)
+- tools/posters/posters.py (HTML, 1080x1350 and 1080x1620 at 2x). Flat bold colour, two-tone DM Serif headline, ONE idea drawn from real app content per product, a different layout each time. No tilted cards, round stickers, handwriting, swooshes or pill buttons (the December template).

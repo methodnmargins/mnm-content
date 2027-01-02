@@ -450,3 +450,15 @@ One product a day, 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: po
 | 7 Jan | Meal | "Dinner, decided." | posts/2027-01-07-{ig,pin}-meal-premium.jpg | #499154562 | #499154606 |
 | 8 Jan | Pricing | "Are you charging enough?" | posts/2027-01-08-{ig,pin}-pricing-premium.jpg | #499154675 | #499154733 |
 | 9 Jan | Cleaning | "Tired of asking?" | posts/2027-01-09-{ig,pin}-clean-premium.jpg | #499154785 | #499154830 |
+
+## 2027-01-10 to 16 — graphic posters (AWAITING OWNER APPROVAL, not scheduled)
+Proposed 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: posts/2027-01-posters-captions.md. Sample numbers from the live demos on 2 Jan.
+| Day | Product | Hook | Files |
+|---|---|---|---|
+| 10 Jan | Debt | "One gone. Eight to go." | posts/2027-01-10-{ig,pin}-debt-poster.jpg |
+| 11 Jan | Goal | "13 days missed. 17 still count." | posts/2027-01-11-{ig,pin}-goal-poster.jpg |
+| 12 Jan | Cleaning | "Always you? Not today." | posts/2027-01-12-{ig,pin}-clean-poster.jpg |
+| 13 Jan | Paycheck | "$634 left. $211 a day." | posts/2027-01-13-{ig,pin}-paycheck-poster.jpg |
+| 14 Jan | Pricing | "Sold for $20.95. What do you keep?" | posts/2027-01-14-{ig,pin}-pricing-poster.jpg |
+| 15 Jan | Budget | "“It’s only $35.” Is it, though?" | posts/2027-01-15-{ig,pin}-budget-poster.jpg |
+| 16 Jan | Meal | "5 p.m. panic? Read the menu." | posts/2027-01-16-{ig,pin}-meal-poster.jpg |
