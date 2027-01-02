@@ -439,14 +439,14 @@ First id = Instagram + TikTok + YouTube, second id = Pinterest.
 - Tue 12 Jan, reel 8 smallest vs highest: 495016395, 495016470
 Explainer pins (7, 10, 9, 8) link to methodnmargins.com. Next free day: Wed 13 Jan.
 
-## 2027-01-03 to 09 — premium still-life images (AWAITING OWNER APPROVAL, not scheduled)
-Proposed: one product a day, 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: posts/2027-01-premium-captions.md. Source: tools/studio3d.
-| Day | Product | Hook | Files |
-|---|---|---|---|
-| 3 Jan | Goal | "Too big? Start tiny." | posts/2027-01-03-{ig,pin}-goal-premium.jpg |
-| 4 Jan | Paycheck | "Will it last to payday?" | posts/2027-01-04-{ig,pin}-paycheck-premium.jpg |
-| 5 Jan | Budget | "Can I spend this?" | posts/2027-01-05-{ig,pin}-budget-premium.jpg |
-| 6 Jan | Debt | "When does this end?" | posts/2027-01-06-{ig,pin}-debt-premium.jpg |
-| 7 Jan | Meal | "Dinner, decided." | posts/2027-01-07-{ig,pin}-meal-premium.jpg |
-| 8 Jan | Pricing | "Are you charging enough?" | posts/2027-01-08-{ig,pin}-pricing-premium.jpg |
-| 9 Jan | Cleaning | "Tired of asking?" | posts/2027-01-09-{ig,pin}-clean-premium.jpg |
+## 2027-01-03 to 09 — premium still-life images (SCHEDULED in Metricool, owner approved 2 Jan)
+One product a day, 10:00 Riyadh / 12:00 PKT, Instagram + Pinterest. Captions: posts/2027-01-premium-captions.md. Source: tools/studio3d.
+| Day | Product | Hook | Files | IG id | Pin id |
+|---|---|---|---|---|---|
+| 3 Jan | Goal | "Too big? Start tiny." | posts/2027-01-03-{ig,pin}-goal-premium.jpg | #499154121 | #499154162 |
+| 4 Jan | Paycheck | "Will it last to payday?" | posts/2027-01-04-{ig,pin}-paycheck-premium.jpg | #499154211 | #499154275 |
+| 5 Jan | Budget | "Can I spend this?" | posts/2027-01-05-{ig,pin}-budget-premium.jpg | #499154331 | #499154385 |
+| 6 Jan | Debt | "When does this end?" | posts/2027-01-06-{ig,pin}-debt-premium.jpg | #499154446 | #499154506 |
+| 7 Jan | Meal | "Dinner, decided." | posts/2027-01-07-{ig,pin}-meal-premium.jpg | #499154562 | #499154606 |
+| 8 Jan | Pricing | "Are you charging enough?" | posts/2027-01-08-{ig,pin}-pricing-premium.jpg | #499154675 | #499154733 |
+| 9 Jan | Cleaning | "Tired of asking?" | posts/2027-01-09-{ig,pin}-clean-premium.jpg | #499154785 | #499154830 |
